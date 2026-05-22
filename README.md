@@ -20,3 +20,13 @@
 - products.csv
 - returns.csv
 - sales_transactions.csv
+
+## Week 2 Completed
+
+### Tasks Completed
+- MySQL database creation
+- SQL table creation
+- CSV import into MySQL
+- SQL sales analysis
+- Revenue analysis
+- Return analysis
